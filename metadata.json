@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Desk",
+  "description": "Institutional dark trading terminal with a configurable Canvas particle interaction system, live market execution, strategy analytics, and trader progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
